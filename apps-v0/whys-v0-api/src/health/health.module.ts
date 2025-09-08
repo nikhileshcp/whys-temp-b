@@ -1,9 +1,9 @@
-import { Controller, Get } from '@nestjs/common';
+import { Module, Optional } from '@nestjs/common';
+import { HealthController } from './health.controller';
+import { DbModule } from '../db/db.module';
 
-@Controller('healthz')
-export class HealthController {
-  @Get()
-  ok() {
-    return { status: 'ok' };
-  }
-}
+@Module({
+  imports: [DbModule],
+  controllers: [HealthController],
+})
+export class HealthModule {}

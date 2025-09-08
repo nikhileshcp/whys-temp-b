@@ -6,6 +6,8 @@
   "main": "index.js",
   "scripts": {
     "dev": "turbo run dev --parallel",
+    "dev:api": "turbo run dev --filter=@whys-v0/api",
+    "dev:worker": "turbo run dev --filter=@whys-v0/worker-py",
     "build": "turbo run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },

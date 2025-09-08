@@ -1,6 +1,7 @@
 {
   "pipeline": {
     "dev": { "cache": false, "persistent": true },
-    "build": { "dependsOn": ["^build"] }
+    "build": { "dependsOn": ["^build"] },
+    "start": { "cache": false, "persistent": true }
   }
 }
